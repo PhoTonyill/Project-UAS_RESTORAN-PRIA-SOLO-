@@ -2,15 +2,8 @@
 // di halaman Menu, dan `category` menentukan di tabel mana menu itu tampil.
 // Setelah dashboard admin dipakai, data menu disimpan di localStorage dan
 // file ini hanya menjadi data awal.
-//
-// Catatan: baru 3 foto yang tersedia (Makanan 1-3), jadi menu baru memakai foto
-// itu sementara. Ganti lewat Admin > Manajemen Menu > Edit.
+
 const base = import.meta.env.BASE_URL;
-const FOTO = [
-  `${base}Gambar/Nasi liwet solo.jpeg`,
-  `${base}Gambar/Nasi gudeg jogja.png`,
-  `${base}Gambar/Selat solo.png`
-];
 
 export const MENU_ITEMS = [
   // ---------------------------------------------------------------- MAKANAN
@@ -18,7 +11,7 @@ export const MENU_ITEMS = [
     id: 'nasi-langgi',
     category: 'Makanan',
     name: 'Nasi Langgi',
-    image: FOTO[0],
+    image: `${base}Gambar/Nasi langgi.jpeg`,
     price: 42000,
     description:
       'Nasi putih atau kuning dengan empal sapi goreng, kentang balado, kering tempe, telur dadar, serundeng, abon sapi, dan sambal terasi.',
@@ -37,7 +30,7 @@ export const MENU_ITEMS = [
     id: 'nasi-liwet',
     category: 'Makanan',
     name: 'Nasi Liwet Solo',
-    image: FOTO[1],
+    image: `${base}Gambar/Nasi liwet solo.jpeg`,
     price: 'Rp35.000',
     description:
       'Nasi gurih bersantan dengan suwiran ayam, telur pindang, sayur labu siam, dan saus areh.',
@@ -54,7 +47,7 @@ export const MENU_ITEMS = [
     id: 'gudeg',
     category: 'Makanan',
     name: 'Nasi Gudeg Jogja',
-    image: FOTO[2],
+    image: `${base}Gambar/Nasi gudeg jogja.png`,
     price: 'Rp38.000',
     description:
       'Nasi dengan gudeg nangka muda, krecek pedas, ayam kampung, dan telur pindang.',
@@ -70,7 +63,7 @@ export const MENU_ITEMS = [
     id: 'selat-solo',
     category: 'Makanan',
     name: 'Selat Solo',
-    image: FOTO[1],
+    image: `${base}Gambar/Selat solo.jpeg`,
     price: 'Rp40.000',
     description:
       'Bistik sapi dengan kuah manis gurih, telur rebus, kentang, sayuran, dan saus mustard Jawa.',
@@ -89,7 +82,7 @@ export const MENU_ITEMS = [
     id: 'timlo-solo',
     category: 'Makanan',
     name: 'Timlo Solo',
-    image: FOTO[0],
+    image: `${base}Gambar/Timlo solo.jpeg`,
     price: 'Rp35.000',
     description:
       'Sup kaldu bening khas Solo dengan sosis Solo, telur pindang, ati ampela, dan mi soun.',
@@ -106,7 +99,7 @@ export const MENU_ITEMS = [
     id: 'pecel-madiun',
     category: 'Makanan',
     name: 'Nasi Pecel Madiun',
-    image: FOTO[2],
+    image: `${base}Gambar/Gambar Makanan Solo.jpg`,
     price: 'Rp25.000',
     description:
       'Nasi dengan aneka sayuran rebus, saus kacang tanah, dan rempeyek renyah.',
@@ -121,7 +114,7 @@ export const MENU_ITEMS = [
     id: 'lontong-solo',
     category: 'Makanan',
     name: 'Lontong Solo',
-    image: FOTO[0],
+    image: `${base}Gambar/Lontong solo.jpeg`,
     price: 'Rp30.000',
     description:
       'Potongan lontong dengan kuah santan opor ayam, sayur labu siam, dan telur rebus.',
@@ -139,7 +132,7 @@ export const MENU_ITEMS = [
     id: 'es-dawet',
     category: 'Minuman',
     name: 'Es Dawet / Cendol',
-    image: FOTO[1],
+    image: `${base}Gambar/Es dawet.jpeg`,
     price: 18000,
     description:
       'Minuman dingin khas Jawa dengan dawet hijau, nangka, kuah santan, dan cairan gula merah.',
@@ -155,7 +148,7 @@ export const MENU_ITEMS = [
     id: 'wedang-ronde',
     category: 'Minuman',
     name: 'Wedang Ronde',
-    image: FOTO[2],
+    image: `${base}Gambar/Wedang ronde.jpeg`,
     price: 16000,
     description:
       'Wedang jahe hangat manis dengan bola-bola ketan berisi kacang tanah tumbuk.',
@@ -169,7 +162,7 @@ export const MENU_ITEMS = [
     id: 'es-campur',
     category: 'Minuman',
     name: 'Es Campur / Es Teler',
-    image: FOTO[0],
+    image: `${base}Gambar/Es campur.jpeg`,
     price: 22000,
     description:
       'Es segar berisi nangka, alpukat, kelapa muda, dan agar-agar dengan sirup serta susu kental manis.',
@@ -186,7 +179,7 @@ export const MENU_ITEMS = [
     id: 'teh-poci',
     category: 'Minuman',
     name: 'Teh Poci',
-    image: FOTO[1],
+    image: `${base}Gambar/Teh poci.jpeg`,
     price: 12000,
     description: 'Teh melati asli yang diseduh dalam poci tanah liat, disajikan dengan gula batu.',
     ingredients: ['Seduhan daun teh melati asli', 'Bongkahan gula batu'],
@@ -198,7 +191,7 @@ export const MENU_ITEMS = [
     id: 'sosis-solo',
     category: 'Camilan',
     name: 'Sosis Solo (Goreng/Kukus)',
-    image: FOTO[0],
+    image: `${base}Gambar/Sosis Solo.jpeg`,
     price: 12000,
     description:
       'Daging ayam giling berbumbu manis yang dibalut kulit dadar tipis, digoreng atau dikukus.',
@@ -213,7 +206,7 @@ export const MENU_ITEMS = [
     id: 'tempe-mendoan',
     category: 'Camilan',
     name: 'Tempe Mendoan',
-    image: FOTO[2],
+    image: `${base}Gambar/Tempe.jpeg`,
     price: 15000,
     description:
       'Irisan tempe lebar dalam adonan tepung dan daun bawang, digoreng sebentar hingga lembek.',
@@ -228,7 +221,7 @@ export const MENU_ITEMS = [
     id: 'bakwan-jagung',
     category: 'Camilan',
     name: 'Bakwan Jagung',
-    image: FOTO[1],
+    image: `${base}Gambar/Bakwan.jpeg`,
     price: 12000,
     description: 'Pipilan jagung manis dalam adonan tepung berbumbu, digoreng kering dan renyah.',
     ingredients: [
@@ -242,7 +235,7 @@ export const MENU_ITEMS = [
     id: 'pisang-goreng',
     category: 'Camilan',
     name: 'Pisang Goreng',
-    image: FOTO[0],
+    image: `${base}Gambar/Pisang.jpeg`,
     price: 15000,
     description: 'Pisang kepok pilihan dibalut adonan tepung manis yang krispi.',
     ingredients: ['Buah pisang kepok pilihan', 'Balutan adonan tepung manis krispi'],
@@ -254,7 +247,7 @@ export const MENU_ITEMS = [
     id: 'empal-goreng',
     category: 'Lauk tambahan',
     name: 'Empal Goreng',
-    image: FOTO[0],
+    image: `${base}Gambar/Empal.png`,
     price: 22000,
     description: 'Daging sapi empuk yang diungkep bumbu ketumbar dan gula merah, lalu digoreng gurih.',
     ingredients: [
@@ -268,7 +261,7 @@ export const MENU_ITEMS = [
     id: 'ayam-kalasan',
     category: 'Lauk tambahan',
     name: 'Ayam Goreng Kalasan / Bakar',
-    image: FOTO[1],
+    image: `${base}Gambar/Ayam.png`,
     price: 24000,
     description: 'Ayam potong pilihan diungkep bumbu manis air kelapa, digoreng atau dibakar madu/kecap.',
     ingredients: [
@@ -282,7 +275,7 @@ export const MENU_ITEMS = [
     id: 'tahu-tempe-bacem',
     category: 'Lauk tambahan',
     name: 'Tahu & Tempe Bacem',
-    image: FOTO[2],
+    image: `${base}Gambar/TahuTempeBacem.png`,
     price: 10000,
     description: 'Tahu dan tempe yang direbus dalam bumbu gula merah dan rempah pekat, digoreng sebentar.',
     ingredients: [
@@ -296,7 +289,7 @@ export const MENU_ITEMS = [
     id: 'sambal-goreng-krecek',
     category: 'Lauk tambahan',
     name: 'Sambal Goreng Krecek',
-    image: FOTO[2],
+    image: `${base}Gambar/Sambel.png`,
     price: 18000,
     description: 'Kerupuk kulit sapi lumer dalam kuah santan pedas gurih dengan cabai rawit utuh.',
     ingredients: ['Kerupuk kulit sapi lumer', 'Kuah santan pedas gurih', 'Cabai rawit utuh'],
@@ -306,7 +299,7 @@ export const MENU_ITEMS = [
     id: 'sate-puyuh-ati',
     category: 'Lauk tambahan',
     name: 'Sate Telur Puyuh & Ati Ampela',
-    image: FOTO[1],
+    image: `${base}Gambar/sate.png`,
     price: 14000,
     description: 'Telur puyuh rebus dan ati ampela ayam dalam bumbu baceman manis gurih, ditusuk sate.',
     ingredients: [
@@ -320,7 +313,7 @@ export const MENU_ITEMS = [
     id: 'telur-pindang-dadar',
     category: 'Lauk tambahan',
     name: 'Telur Pindang / Telur Dadar Iris',
-    image: FOTO[0],
+    image: `${base}Gambar/telur.png`,
     price: 8000,
     description: 'Pilihan telur rebus rempah (pindang) atau telur dadar iris tipis.',
     ingredients: [
@@ -333,7 +326,7 @@ export const MENU_ITEMS = [
     id: 'kerupuk-emping-rempeyek',
     category: 'Lauk tambahan',
     name: 'Kerupuk Udang, Emping, & Rempeyek',
-    image: FOTO[2],
+    image: `${base}Gambar/Kerupuk.png`,
     price: 8000,
     description: 'Aneka pelengkap renyah: kerupuk udang, emping melinjo, dan rempeyek gurih.',
     ingredients: [

@@ -24,7 +24,7 @@ export const initialGallery = [
   { id: 'g1', title: 'Suasana Restoran Pria Solo', src: `${base}Gambar/Pria solo (2).jpg` },
   { id: 'g2', title: 'Nasi Liwet Solo', src: `${base}Gambar/Nasi liwet solo.jpeg` },
   { id: 'g3', title: 'Nasi Gudeg Jogja', src: `${base}Gambar/Nasi gudeg jogja.png` },
-  { id: 'g4', title: 'Selat Solo', src: `${base}Gambar/Selat solo.png` },
+  { id: 'g4', title: 'Selat Solo', src: `${base}Gambar/Selat solo.jpeg` },
 ];
 
 // Isi awal sama dengan teks di HomePage (bagian Cerita Kami & Kontak).
